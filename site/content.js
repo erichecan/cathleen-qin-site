@@ -12,7 +12,7 @@ window.CONTENT = {
 
   /* ---------- 浏览器标签页 ---------- */
   meta: {
-    title: 'Cathleen Qin — Healing · Awakening · Authentic Living',
+    title: 'Cathleen Qin — Awaken, Heal and Live Authentically',
     description: 'Helping people heal, awaken, and create a life that is authentic, meaningful, and whole.',
   },
 
@@ -21,22 +21,22 @@ window.CONTENT = {
     brand: 'Cathleen Q',
     links: [
       { label: 'HOME',     href: '#home'     },
-      { label: 'MY STORY', href: '#about'    },
-      { label: 'SPEAKING', href: '#speaking' },
-      { label: 'WRITING',  href: '#writing'  },
-      { label: 'CONTACT',  href: '#contact'  },
+      { label: 'MY STORY', href: '#my-story' },
+      { label: 'WORKSHOPS', href: '#speaking' },
+      { label: 'BLOGS',     href: 'blogs.html' },
+      { label: 'CONTACT',   href: 'contact.html' },
     ],
-    cta: { label: 'START YOUR JOURNEY', href: '#contact' },
+    cta: { label: 'START YOUR JOURNEY', href: 'one-on-one-coaching.html' },
   },
 
   /* ---------- 首屏 ---------- */
   hero: {
     title: 'Cathleen Q',
-    tagline: 'Heal. Awaken. Live Authentically.',
+    tagline: 'Awaken, Heal and Live Authentically',
     lead: 'Founder · Writer · Transformation Guide',
     note: 'Helping people reconnect with themselves through Healing · Awakening · Authentic Living.',
-    primaryCta:   { label: 'START YOUR JOURNEY', href: '#contact' },
-    secondaryCta: { label: 'MY STORY',           href: '#about'   },
+    primaryCta:   { label: 'START YOUR JOURNEY', href: 'one-on-one-coaching.html' },
+    secondaryCta: { label: 'MY STORY',           href: '#my-story' },
     image: { src: 'images/hero-portrait.jpg', alt: 'Cathleen Qin 肖像' },
   },
 
@@ -46,6 +46,47 @@ window.CONTENT = {
     text: 'From building better careers to helping people come back to themselves.',
     body: 'For nearly two decades, Cathleen built Pioneer Group and supported immigrants and professionals through education, career development, employment, and entrepreneurship. Her work later expanded through Soul Good Happy Women Club and Soul Beauty Healing Center. Today, those chapters come together in Back to Yourself — an invitation to heal, awaken, and live more authentically.',
     image: { src: 'images/quote-vase.jpg', alt: 'Cathleen Qin 演讲舞台照' },
+  },
+
+  /* ---------- My Story (Founder story, November 26, 2026) ---------- */
+  myStory: {
+    eyebrow: 'MY STORY',
+    title: 'I Was Building the Same Dream All Along',
+    preview: [
+      'For nearly twenty years, I thought I was building different businesses.',
+      'Today, I realized that I had been pursuing the same dream all along.',
+    ],
+    paragraphs: [
+      'When I immigrated to Canada in 2005, I understood how challenging it could be to rebuild a life in a new country.',
+      'In 2007, I founded Pioneer to help immigrants discover their career paths, access education, find meaningful employment, and establish financial independence.',
+      'I wanted people to have the opportunity to build a better life.',
+      'Later, my journey led me into health and wellness.',
+      'I founded a wellness clinic because I believed that people deserved not only successful careers, but also healthy bodies and a better quality of life.',
+      'I also wanted to support the compassionate practitioners who dedicated themselves to caring for others.',
+      'Yet, somewhere along the way, I forgot to include myself in the life I was trying to create for others.',
+      'Through seven years of my own awakening, healing, and personal transformation, I began to understand that a truly abundant life requires more than professional success and physical well-being.',
+      'It also requires inner freedom, self-awareness, self-love, and the courage to live authentically.',
+      'Today, as I prepare to build Soul Beauty Healing Hub, I can finally see the connection between all the chapters of my life.',
+      'Career empowerment.',
+      'Physical well-being.',
+      'Spiritual awakening and inner transformation.',
+      'They were never separate dreams.',
+      'They were different expressions of the same purpose — to help people live healthier, freer, more fulfilling, and abundant lives.',
+      'And now, at 55, I am learning to include myself in that purpose.',
+      'I no longer want to build success through self-sacrifice.',
+      'I want to create opportunities for others while honouring my own health, happiness, freedom, and abundance.',
+      'I am not starting over.',
+      'I am bringing together everything I have lived, learned, and become.',
+      'For nearly twenty years, I helped others build better lives.',
+      'Today, I understand that my deepest purpose is to empower people to live their lives fully — in body, mind, and soul.',
+      'And this time, that dream includes me.',
+    ],
+    signature: [
+      'Be Free. Be Bold. Be Authentically You.',
+      'Your Authenticity Is Your Power.',
+      'Cathleen Q 🧡',
+      'November 26, 2026',
+    ],
   },
 
   /* ---------- 转折点 ---------- */
@@ -75,7 +116,7 @@ window.CONTENT = {
   /* ---------- 理念 ---------- */
   philosophy: {
     eyebrow: 'MY PHILOSOPHY',
-    title: 'From Career Transformation to Human Transformation',
+    title: 'From Career Transformation to Life Transformation',
     lines: [
       'Education was never only about education.',
       'Career planning was never only about jobs.',
@@ -99,16 +140,16 @@ window.CONTENT = {
 
   /* ---------- 写作 ---------- */
   writing: {
-    title: 'Writing',
+    title: 'Blogs',
     body: 'Reflections on healing, awakening, and authentic living.',
     topics: ['Receiving', 'Inner Critic', 'Boundaries', 'Life Flow'],
-    link: { label: 'Read My Latest Reflections', href: '#journal' },
+    link: { label: 'Read My Latest Reflections', href: 'blogs.html' },
     image: { src: 'images/writing-desk.jpg', alt: '书桌上的笔记本与咖啡' },
   },
 
   /* ---------- 演讲 ---------- */
   speaking: {
-    title: 'Speaking',
+    title: 'Workshops',
     body: 'Conversations that create transformation in work, leadership, and life.',
     topics: [
       'Healing & Self-Awareness',
@@ -152,7 +193,11 @@ window.CONTENT = {
   footer: {
     quote: 'Come back to yourself.',
     sub: 'Transformation is not about becoming someone new. It begins by reconnecting with who you truly are.',
-    cta: { label: 'START YOUR JOURNEY', href: 'https://soulgoodwclub.org/', target: '_blank' },
+    partnershipsTitle: 'Begin Partnerships',
+    partnerships: [
+      { label: 'Pioneer Group', href: 'https://pioneergroups.ca/', target: '_blank' },
+      { label: 'Soul Good', href: 'https://soulgoodwclub.org/', target: '_blank' },
+    ],
     /* icon 可选值：instagram / facebook / linkedin / youtube / mail */
     social: [
       { icon: 'instagram', label: 'Instagram',  href: 'https://www.instagram.com/cathleenqin/',        target: '_blank' },
@@ -162,6 +207,6 @@ window.CONTENT = {
       { icon: 'mail',      label: 'Newsletter', href: '#' },
     ],
     tagline: 'Cathleen Q | Founder · Writer · Transformation Guide',
-    copyright: 'Healing · Awakening · Authentic Living',
+    copyright: 'Awaken, Heal and Live Authentically',
   },
 };

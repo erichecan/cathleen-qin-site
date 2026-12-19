@@ -47,6 +47,10 @@ body{
   font-family:var(--sans);font-weight:300;font-size:15px;line-height:1.85;
   -webkit-font-smoothing:antialiased;
 }
+@media (min-width:1280px){
+  html{font-size:17px}
+  body{font-size:16px}
+}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 ul{margin:0;padding:0;list-style:none}
@@ -173,6 +177,30 @@ svg{display:block}
   line-height:1.22;color:var(--green-900);max-width:490px;
 }
 .quote__note{margin-top:26px;font-size:.88rem;line-height:1.7;max-width:515px}
+
+/* ===========================================================================
+   My Story
+   =========================================================================== */
+.my-story{background:var(--white);padding-block:clamp(48px,7vw,88px)}
+.my-story__inner{max-width:900px}
+.my-story__eyebrow{display:block;margin-bottom:14px}
+.my-story__title{font-size:clamp(2rem,3.4vw,3rem);margin-bottom:22px}
+.my-story__preview p,.my-story__paragraphs p{
+  font-size:1rem;line-height:1.85;color:var(--ink);margin-top:14px
+}
+.my-story__details{margin-top:24px}
+.my-story__details summary{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:14px 26px;border:1px solid var(--green-800);color:var(--green-900);
+  font-size:.76rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;
+  cursor:pointer;list-style:none
+}
+.my-story__details summary::-webkit-details-marker{display:none}
+.my-story__details summary::after{content:'+';font-size:1.15rem;line-height:1;margin-left:12px}
+.my-story__details[open] summary::after{content:'−'}
+.my-story__paragraphs{margin-top:22px}
+.my-story__signature{margin-top:30px;color:var(--green-900);font-family:var(--serif);font-size:1.16rem;line-height:1.7}
+.my-story__signature p{margin-top:4px}
 
 /* ===========================================================================
    转折点
@@ -324,7 +352,10 @@ svg{display:block}
   color:#F4F0E6;max-width:432px;margin:0 auto;
 }
 .foot .rule{margin:10px auto 0}
-.foot .btn{margin-top:14px}
+.foot__partnerships{margin-top:14px}
+.foot__partnerships-title{font-size:.76rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#F4F0E6}
+.foot__partnership-links{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:12px}
+.foot__partnership-links .btn{margin:0}
 .foot__social{
   display:flex;flex-wrap:wrap;justify-content:center;align-items:center;
   gap:clamp(14px,2.6vw,30px);margin-top:14px;
@@ -584,6 +615,28 @@ svg{display:block}
     </div>
   </section>
 
+  <!-- ============================ My Story ============================ -->
+  <section class="my-story" id="my-story">
+    <div class="shell my-story__inner">
+      <div class="reveal">
+        <span class="eyebrow my-story__eyebrow" data-t="myStory.eyebrow"></span>
+        <h2 class="h-serif my-story__title" data-t="myStory.title"></h2>
+        <div class="my-story__preview" data-list="myStory.preview">
+          <template><p data-t="."></p></template>
+        </div>
+        <details class="my-story__details">
+          <summary>Read My Story</summary>
+          <div class="my-story__paragraphs" data-list="myStory.paragraphs">
+            <template><p data-t="."></p></template>
+          </div>
+          <div class="my-story__signature" data-list="myStory.signature">
+            <template><p data-t="."></p></template>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <!-- ============================ 转折点 ============================ -->
   <section class="turning" id="about">
     <div class="shell">
@@ -753,7 +806,12 @@ svg{display:block}
     <p class="foot__quote" data-t="footer.quote"></p>
     <hr class="rule">
     <p class="foot__sub" data-t="footer.sub"></p>
-    <a class="btn btn--gold" data-link="footer.cta"></a>
+    <div class="foot__partnerships">
+      <p class="foot__partnerships-title" data-t="footer.partnershipsTitle"></p>
+      <div class="foot__partnership-links" data-list="footer.partnerships">
+        <template><a class="btn btn--gold" data-link="."></a></template>
+      </div>
+    </div>
     <div class="foot__social" data-list="footer.social" data-sep="1">
       <template>
         <a data-link="." data-keep-text="1">

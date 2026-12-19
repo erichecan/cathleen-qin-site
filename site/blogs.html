@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guided Reflections | Cathleen Q</title>
+<meta name="description" content="Cathy's reflections on healing, awakening, and authentic living. She reflects on her life experiences and her deep, inner observations.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body>
+<header class="page-nav"><div class="page-shell page-nav__inner">
+  <a class="page-brand" href="index.html">Cathleen Q</a>
+  <nav class="page-links" aria-label="Main navigation"><a href="index.html#my-story">My Story</a><a href="index.html#speaking">Workshops</a><a href="blogs.html" aria-current="page">Blogs</a><a href="contact.html">Contact</a></nav>
+</div></header>
+<main class="page-main page-shell">
+  <header class="page-hero">
+    <p class="eyebrow">Blogs</p>
+    <h1>Guided Reflections</h1>
+    <p class="page-hero__description">Cathy's reflections on healing, awakening, and authentic living. She reflects on her life experiences and her deep, inner observations.</p>
+    <img class="author-photo" src="images/hero-portrait.jpg" alt="Cathleen Qin">
+  </header>
+  <nav class="category-list" aria-label="Filter reflections">
+    <button class="category-filter" type="button" data-category="Receiving" aria-pressed="true">Receiving</button>
+    <button class="category-filter" type="button" data-category="Inner Critic" aria-pressed="false">Inner Critic</button>
+    <button class="category-filter" type="button" data-category="Boundaries" aria-pressed="false">Boundaries</button>
+    <button class="category-filter" type="button" data-category="Life Flow" aria-pressed="false">Life Flow</button>
+  </nav>
+  <section aria-labelledby="reflections-heading">
+    <h2 class="section-title" id="reflections-heading">Reflections</h2>
+    <div class="empty-state" id="reflection-empty">Reflections: 待客户提供</div>
+    <div class="reflection-carousel" id="reflection-list" aria-live="polite"></div>
+    <template id="reflection-card-template">
+      <article class="reflection-card" data-reflection-category="">
+        <a href="reflection-template.html">
+          <img src="" alt="">
+          <div class="reflection-card__body"><p class="eyebrow" data-field="category"></p><h3 data-field="title"></h3><p data-field="description"></p></div>
+        </a>
+      </article>
+    </template>
+  </section>
+</main>
+<footer class="page-footer"><div class="page-shell"><a href="index.html">Cathleen Q</a></div></footer>
+<script>
+  var reflections = [];
+  var activeCategory = 'Receiving';
+  var list = document.getElementById('reflection-list');
+  var empty = document.getElementById('reflection-empty');
+  var template = document.getElementById('reflection-card-template');
+  function renderReflections() {
+    list.replaceChildren();
+    var matching = reflections.filter(function (reflection) {
+      return reflection.category === activeCategory;
+    });
+    empty.hidden = matching.length > 0;
+    matching.forEach(function (reflection) {
+      var card = template.content.firstElementChild.cloneNode(true);
+      card.dataset.reflectionCategory = reflection.category;
+      card.querySelector('a').href = reflection.href;
+      card.querySelector('img').src = reflection.image;
+      card.querySelector('img').alt = reflection.imageAlt;
+      card.querySelector('[data-field="category"]').textContent = reflection.category;
+      card.querySelector('[data-field="title"]').textContent = reflection.title;
+      card.querySelector('[data-field="description"]').textContent = reflection.description;
+      list.appendChild(card);
+    });
+  }
+  document.querySelectorAll('[data-category]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      document.querySelectorAll('[data-category]').forEach(function (item) {
+        item.setAttribute('aria-pressed', String(item === button));
+      });
+      activeCategory = button.dataset.category;
+      renderReflections();
+    });
+  });
+  renderReflections();
+</script>
+</body>
+</html>
